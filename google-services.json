@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "809884795692",
+    "project_id": "pakbreeders-954d4",
+    "storage_bucket": "pakbreeders-954d4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:809884795692:android:0393c45abe32c8edf32289",
+        "android_client_info": {
+          "package_name": "com.PakBreeders"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCw3ylFXFwEvokLvioNl9OcrkG40MAguLY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

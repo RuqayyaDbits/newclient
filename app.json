@@ -1,0 +1,139 @@
+{
+  "expo": {
+    "name": "Pak Breeders",
+    "slug": "PakBreeders",
+    "version": "1.0.6",
+    "versionCode": 10,
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "plugins": [
+      [
+        "expo-build-properties",
+        {
+          "ios": {
+            "useFrameworks": "static"
+          },
+          "android": {
+            "compileSdkVersion": 34,
+            "targetSdkVersion": 34,
+            "buildToolsVersion": "34.0.0",
+            "kotlinVersion": "1.8.0"
+          }
+        }
+      ],
+      [
+        "react-native-google-mobile-ads",
+        {
+          "androidAppId": "ca-app-pub-1519369510342750~5574181953"
+        }
+      ],
+      "./react-native-maps-plugin",
+      [
+        "@stripe/stripe-react-native",
+        {
+          "merchantIdentifier": "",
+          "enableGooglePay": false
+        }
+      ],
+      [
+        "expo-document-picker",
+        {
+          "appleTeamId": "MUH87G87",
+          "iCloudContainerEnvironment": "Production"
+        }
+      ],
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/icon96x96.png",
+          "color": "#ffffff",
+          "mode": "production"
+        }
+      ],
+      "expo-localization"
+    ],
+    "splash": {
+      "image": "./assets/mainSplash.png",
+      "backgroundColor": "#fdc732",
+      "resizeMode": "contain"
+    },
+    "notification": {
+      "icon": "./assets/icon96x96.png",
+      "color": "#ffffff",
+      "iosDisplayInForeground": true,
+      "androidMode": "default"
+    },
+    "updates": {
+      "fallbackToCacheTimeout": 0
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "bitcode": "Debug",
+      "usesAppleSignIn": true,
+      "supportsTablet": true,
+      "bundleIdentifier": "com.PakBreeders",
+      "buildNumber": "1",
+      "usesIcloudStorage": true,
+      "infoPlist": {
+        "NSCameraUsageDescription": "PakBreeders uses the camera to capture and upload user profile image and Listing Image to the server.",
+        "NSPhotoLibraryUsageDescription": "PakBreeders needs access to the photo library to select and upload user profile image and Listing Image to the server.",
+        "NSPhotoLibraryAddUsageDescription": "PakBreeders needs access to the photo library to select and upload user profile image and Listing Image to the server.",
+        "NSLocationWhenInUseUsageDescription": "PakBreeders usages device location on listing information, Listing search Data and User information.",
+        "NSLocationAlwaysAndWhenInUseUsageDescription": "PakBreeders usages device location on listing information, Listing search Data and User information.",
+        "NSLocationAlwaysUsageDescription": "PakBreeders uses device location on listing information, Listing search Data and User information.",
+        "NSMicrophoneUsageDescription": "PakBreeders uses your microphone while taking video of your product for uploading in listing information.",
+        "CFBundleAllowMixedLocalizations": true,
+        "UIBackgroundModes": [
+          "remote-notification"
+        ]
+      },
+      "config": {
+        "googleMapsApiKey": "AIzaSyCpdG63RaI9kv-8eIdhKhUHW_f7zeXxzQE",
+        "usesNonExemptEncryption": false
+      }
+    },
+    "android": {
+      "package": "com.PakBreeders",
+      "googleServicesFile": "./google-services.json",
+      "config": {
+        "googleMaps": {
+          "apiKey": "AIzaSyCpdG63RaI9kv-8eIdhKhUHW_f7zeXxzQE"
+        }
+      },
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#fff"
+      },
+      "permissions": [
+        "CAMERA",
+        "CAMERA_ROLL",
+        "MEDIA_LIBRARY",
+        "READ_EXTERNAL_STORAGE",
+        "WRITE_EXTERNAL_STORAGE",
+        "RECORD_AUDIO",
+        "READ_PHONE_STATE",
+        "READ_CONTACTS",
+        "LOCATION",
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_FINE_LOCATION",
+        "RECEIVE_BOOT_COMPLETED",
+        "android.permission.INTERNET",
+        "POST_NOTIFICATIONS"
+      ],
+      "versionCode": 11
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "scheme": "pakbreeders",
+    "extra": {
+      "eas": {
+        "projectId": "8fb89c35-9396-45c7-8716-0ffc60b62d29"
+      }
+    },
+    "owner": "pakbreeders"
+  }
+}
